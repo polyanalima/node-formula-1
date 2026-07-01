@@ -114,6 +114,9 @@ Acesse no navegador ou via API client (Thunder Client, Insomnia, Postman, etc.):
 - Implementar autenticação JWT para usuários.
 - Publicar a API em um serviço de nuvem (Heroku, Vercel ou Azure).
 
+
 👨‍💻 Autor
+
+
 Desenvolvido por [Polyana Lima]
 Inspirado pelo repositório https://github.com/digitalinnovationone/node-formula-1
