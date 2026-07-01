@@ -47,11 +47,15 @@ Os nomes dos times e pilotos foram preenchidos com auxílio de IA (ChatGPT), gar
 ```
 
 📜 Rotas Disponíveis
+
+
 🔹 Times
+
 GET /teams  
 Retorna todos os times de Fórmula 1 cadastrados.
 
 🔹 Pilotos
+
 GET /drivers  
 Retorna todos os pilotos de Fórmula 1 cadastrados.
 
@@ -83,9 +87,9 @@ npm run start:dev
 Acesse no navegador ou via API client (Thunder Client, Insomnia, Postman, etc.):
 
 ```
-- `http://localhost:3333/teams`
-- `http://localhost:3333/drivers`
-- `http://localhost:3333/drivers/1`
+- http://localhost:3333/teams
+- http://localhost:3333/drivers
+- http://localhost:3333/drivers/1
 ```
 
 ## ✨ Diferenciais do projeto
