@@ -23,17 +23,19 @@ Este projeto foi desenvolvido com foco em simplicidade, performance e boas prát
    Framework escolhido pela sua performance e simplicidade:  
    ```bash
    npm i fastify
+   ```
    
 3. **Configuração de CORS**
 Para permitir requisições de diferentes origens, foi configurado o CORS:
  ```bash
 npm i @fastify/cors
+ ```
 
 4. **Dados da Fórmula 1**
 Os nomes dos times e pilotos foram preenchidos com auxílio de IA (ChatGPT), garantindo realismo e completude.
 
 📂 Estrutura do Projeto
-
+```
 ├── src/                # Código da aplicação
 │   └── server.ts       # Arquivo principal da API
 ├── package.json        # Dependências e scripts
@@ -42,8 +44,7 @@ Os nomes dos times e pilotos foram preenchidos com auxílio de IA (ChatGPT), gar
 ├── .gitignore          # Ignora arquivos desnecessários 
 ├── README.md           # Documentação principal 
 └── LICENSE             # Licença 
-
-
+```
 
 📜 Rotas Disponíveis
 🔹 Times
@@ -65,14 +66,17 @@ Exemplo: /drivers/1
 ```
 git clone https://github.com/polyanalima/node-formula-1.git
 cd minimal-f1-api
+```
 
 2. Instale as dependências:
 ```
 npm install
+```
 
 3. Inicie o servidor em modo de desenvolvimento:
 ```
 npm run start:dev      
+```
 
 4. 🔗 Endpoints disponíveis
 
@@ -82,7 +86,7 @@ Acesse no navegador ou via API client (Thunder Client, Insomnia, Postman, etc.):
 - `http://localhost:3333/teams`
 - `http://localhost:3333/drivers`
 - `http://localhost:3333/drivers/1`
-
+```
 
 ## ✨ Diferenciais do projeto
 - Estrutura minimalista e clara, ideal para estudos e entrevistas técnicas.
