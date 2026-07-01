@@ -34,6 +34,8 @@ npm i @fastify/cors
 4. **Dados da Fórmula 1**
 Os nomes dos times e pilotos foram preenchidos com auxílio de IA (ChatGPT), garantindo realismo e completude.
 
+
+
 📂 Estrutura do Projeto
 ```
 ├── src/                # Código da aplicação
@@ -45,6 +47,8 @@ Os nomes dos times e pilotos foram preenchidos com auxílio de IA (ChatGPT), gar
 ├── README.md           # Documentação principal 
 └── LICENSE             # Licença 
 ```
+
+
 
 📜 Rotas Disponíveis
 
@@ -63,6 +67,8 @@ GET /drivers/:id
 Retorna os detalhes de um piloto específico pelo seu id.
 
 Exemplo: /drivers/1
+
+
 
 
 ▶️ Como Executar
@@ -91,6 +97,8 @@ Acesse no navegador ou via API client (Thunder Client, Insomnia, Postman, etc.):
 - http://localhost:3333/drivers
 - http://localhost:3333/drivers/1
 ```
+
+
 
 ## ✨ Diferenciais do projeto
 - Estrutura minimalista e clara, ideal para estudos e entrevistas técnicas.
