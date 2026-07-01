@@ -117,6 +117,5 @@ Acesse no navegador ou via API client (Thunder Client, Insomnia, Postman, etc.):
 
 👨‍💻 Autor
 
-
-Desenvolvido por [Polyana Lima]
+Desenvolvido por Polyana Lima
 Inspirado pelo repositório https://github.com/digitalinnovationone/node-formula-1
